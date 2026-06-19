@@ -1,0 +1,7 @@
+Relatório de Alunos
+
+João - Matrícula: 101 - Média: 5.50 - Menção: MM - Aprovado
+Maria - Matrícula: 102 - Média: 4.75 - Menção: MI - Reprovado
+Carlos - Matrícula: 103 - Média: 2.00 - Menção: II - Reprovado
+Ana - Matrícula: 104 - Média: 7.00 - Menção: MS - Aprovado
+Pedro - Matrícula: 105 - Média: 9.50 - Menção: SS - Aprovado
